@@ -1,19 +1,22 @@
-# `TouiAyoub`
+## TouiAyoub
 
+Robotics software engineer. I work on autonomous navigation, mapping and 3D LiDAR perception for real mobile robots with ROS 2, C++ and Python. My personal projects explore robot perception, robot learning and Physical AI.
 
-Hello, this is **TouiAyoub**, a [GitHub Star ⭐️](https://stars.github.com/profiles/f/).
+### Selected projects
 
-I'm a passionate **software developer** living in **Istanbul, Turkey**, working for [Automattic](https://automattic.com) as **Developer Advocate** in the **[WordPress](https://wordpress.org)** team.
-I **wrote a book** about **JavaScript**. I love being part of development of web technologies. I like to **organize conferences and give talks**.
-I love **open source development** and I build things on my GitHub profile (here).
-I love **JavaScript** and **Ruby (and RoR)**.
+- **[camera-lidar-perception](https://github.com/AungKaung1928/camera-lidar-perception)**: calibration error on real KITTI data; 1° of yaw shifts projected points 14.3–15.5 px
+- **[TF-Transform-Explorer](https://github.com/AungKaung1928/TF-Transform-Explorer)**: ROS 2 SLAM, Nav2 patrol, TF anomaly detector; 12 of 12 goals in Gazebo
+- **[so-arm100-il](https://github.com/AungKaung1928/so-arm100-il)**: imitation learning on a simulated arm; ACT-style 0.77 vs BC 0.05 lift success in one training run; 0.12–0.92 across 6 seeds
+- **[mujoco-vecenv-cpp](https://github.com/AungKaung1928/mujoco-vecenv-cpp)**: C++17 MuJoCo env, 1.93x Python throughput at 8 workers, 6,275 / 6,275 observations bit-identical
+- **[mujoco-clutter-detect](https://github.com/AungKaung1928/mujoco-clutter-detect)**: synthetic-data detector, 0.91 mAP; INT8 1.38 ms on one CPU thread
+- **[robot-demo-audit](https://github.com/AungKaung1928/robot-demo-audit)**: bad demos in public real-robot LeRobot data; offline, command lag raises prediction error, dropping the 5 flagged demos changes little
 
-- ⭐️ [My GitHub Star Profile](https://stars.github.com/profiles/f/)
-- 💻  [What am I doing about Open Source? (**GitHub**, you're already here)](https://github.com/f)
-- 𝕏  [What do I think? (**X**)](https://x.com/fkadev)
-- 🦋 [What do I also think? (**Bluesky**)](https://bsky.app/profile/fka.dev)
-- 🏹  [Curriculum vitae, the path of my life (**LinkedIn**)](https://linkedin.com/in/fatihkadirakin)
+### Learning apps
 
-Do not forget to view my open source projects below 👇🏻
+[Robotics 101](https://robotics-101.vercel.app) · [Hello Physical AI](https://hello-physical-ai.vercel.app) (English, Japanese)
 
-> P.S. To read this intro on terminal, just run `npx fka`. But why? -- why not? 🤷🏻‍♂️
+### Open-source contributions
+
+PRs (open): [LeRobot](https://github.com/huggingface/lerobot/pull/5423) · [LeRobot](https://github.com/huggingface/lerobot/pull/5775) · [OpenArm](https://github.com/enactic/openarm_dataset/pull/82) · [BOP Toolkit](https://github.com/thodan/bop_toolkit/pull/232) · [Gymnasium-Robotics](https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/387) · [mink](https://github.com/kevinzakka/mink/pull/215)
+
+[Portfolio](https://aungkaung1928.github.io) · [LinkedIn](https://www.linkedin.com/in/aung-kaung-myat-30943a215/)
